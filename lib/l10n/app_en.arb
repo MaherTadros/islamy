@@ -1,0 +1,12 @@
+{
+"@@locale": "en",
+"appName":"Islamy",
+"radio": "Radio", 
+"quran": "Quran", 
+"surahs": "Surahs",
+"hadiths": "Hadiths",
+"settings": "Settings",
+ "language": "Language",
+   "logout": "Logout",
+    "tasbeeh": "Tasbeeh"
+}

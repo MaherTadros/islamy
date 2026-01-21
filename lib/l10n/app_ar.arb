@@ -1,0 +1,12 @@
+{
+"@@locale": "ar",
+"appName":"إسلامي",
+"radio": "الراديو",
+ "quran": "القرآن",
+ "surahs": "السور", 
+ "hadiths": "الأحاديث",
+ "settings": "الإعدادات",
+"language": "اللغة",
+"logout": "تسجيل الخروج",
+"tasbeeh": "تسبيح"
+}
