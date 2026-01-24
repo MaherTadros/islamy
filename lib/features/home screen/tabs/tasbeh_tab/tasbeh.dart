@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:islamy/core/helper/app_colors.dart';
 import 'package:islamy/core/helper/app_images.dart';
+import 'package:islamy/core/theme/my_theme.dart';
+import 'package:islamy/features/home%20screen/manger/my_provider.dart';
+import 'package:provider/provider.dart';
 
 class Tasbeh extends StatefulWidget {
   static const String routeName = 'tasbeh tab';
@@ -16,6 +20,7 @@ class _TasbehState extends State<Tasbeh> {
 
   @override
   Widget build(BuildContext context) {
+    var provider = Provider.of<MyProvider>(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
@@ -23,26 +28,47 @@ class _TasbehState extends State<Tasbeh> {
           child: SizedBox(
             width: double.infinity,
             height: MediaQuery.of(context).size.height * 0.48,
-            child: Stack(
-              alignment: Alignment.topCenter,
-              children: [
-                Positioned(
-                  top: 0,
-                  child: Image.asset(
-                    AppImages.seb7aHeadLightTh,
-                    fit: BoxFit.contain,
-                  ),
-                ),
+            child: provider.currentTheme == MyTheme().lightTheme
+                ? Stack(
+                    alignment: Alignment.topCenter,
+                    children: [
+                      Positioned(
+                        top: 0,
+                        child: Image.asset(
+                          AppImages.seb7aHeadLightTh,
+                          fit: BoxFit.contain,
+                        ),
+                      ),
 
-                Positioned(
-                  top: 35,
-                  child: Image.asset(
-                    AppImages.seb7aBodyLightTh,
-                    fit: BoxFit.contain,
+                      Positioned(
+                        top: 35,
+                        child: Image.asset(
+                          AppImages.seb7aBodyLightTh,
+                          fit: BoxFit.contain,
+                        ),
+                      ),
+                    ],
+                  )
+                : Stack(
+                    alignment: Alignment.topCenter,
+                    children: [
+                      Positioned(
+                        top: 0,
+                        child: Image.asset(
+                          AppImages.seb7aHeadDarkTh,
+                          fit: BoxFit.contain,
+                        ),
+                      ),
+
+                      Positioned(
+                        top: 75,
+                        child: Image.asset(
+                          AppImages.seb7aBodyDarkTh,
+                          fit: BoxFit.contain,
+                        ),
+                      ),
+                    ],
                   ),
-                ),
-              ],
-            ),
           ),
         ),
         Text(
@@ -57,7 +83,9 @@ class _TasbehState extends State<Tasbeh> {
           height: MediaQuery.of(context).size.height * .08,
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(15),
-            color: Color(0xffB7935F),
+            color: provider.currentTheme == MyTheme().darkTheme
+                ? AppColors.thirdDark
+                : AppColors.secondary,
           ),
           child: Center(
             child: Text(
@@ -70,10 +98,8 @@ class _TasbehState extends State<Tasbeh> {
         SizedBox(height: MediaQuery.of(context).size.height * .03),
         ElevatedButton(
           style: ElevatedButton.styleFrom(
-            elevation: 8,
-            backgroundColor: Color(0xffB7935F),
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(20),
+              borderRadius: BorderRadiusGeometry.circular(40),
             ),
             fixedSize: Size(
               MediaQuery.of(context).size.width * .5,

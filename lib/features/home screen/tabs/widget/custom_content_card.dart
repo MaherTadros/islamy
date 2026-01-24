@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:islamy/core/helper/app_colors.dart';
 
 class CustomContentCard extends StatelessWidget {
   const CustomContentCard({super.key, required this.content});
@@ -8,9 +7,9 @@ class CustomContentCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Center(
       child: SizedBox(
-        height: MediaQuery.of(context).size.height * 0.35,
+        height: MediaQuery.of(context).size.height * 0.7,
         child: Card(
-          color: AppColors.cardBackground.withOpacity(0.5),
+          color: Theme.of(context).cardColor,
           margin: EdgeInsets.symmetric(horizontal: 15),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(25),

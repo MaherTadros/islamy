@@ -30,8 +30,23 @@ class AppLocalizationsEn extends AppLocalizations {
   String get language => 'Language';
 
   @override
-  String get logout => 'Logout';
+  String get tasbeeh => 'Tasbeeh';
 
   @override
-  String get tasbeeh => 'Tasbeeh';
+  String get arabic => 'Arabic';
+
+  @override
+  String get english => 'English';
+
+  @override
+  String get mode => 'Mode';
+
+  @override
+  String get lightMode => 'Light Mode';
+
+  @override
+  String get darkMode => 'Dark Mode';
+
+  @override
+  String get back => 'Back ';
 }

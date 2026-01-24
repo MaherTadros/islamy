@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:islamy/core/helper/app_colors.dart';
+
 import 'package:islamy/core/helper/app_images.dart';
 import 'package:islamy/features/home%20screen/tabs/hadith_tab/hadith_screen/hadith_details.dart';
 import 'package:islamy/features/home%20screen/tabs/hadith_tab/hadith_screen/model/hadith_model.dart';
@@ -32,9 +32,17 @@ class _HadithState extends State<Hadith> {
           width: double.infinity,
           height: MediaQuery.of(context).size.height * 0.4,
         ),
-        Divider(thickness: 2, color: AppColors.primary, height: 10),
-        Text(t.surahs, style: Theme.of(context).textTheme.titleLarge),
-        Divider(thickness: 2, color: AppColors.primary, height: 10),
+        Divider(
+          thickness: 2,
+          height: 10,
+          color: Theme.of(context).dividerColor,
+        ),
+        Text(t.hadiths, style: Theme.of(context).textTheme.titleLarge),
+        Divider(
+          thickness: 2,
+          color: Theme.of(context).dividerColor,
+          height: 10,
+        ),
         Expanded(
           child: ListView.separated(
             itemBuilder: (context, index) {
@@ -56,10 +64,10 @@ class _HadithState extends State<Hadith> {
               );
             },
             separatorBuilder: (context, index) => Divider(
+              color: Theme.of(context).dividerColor,
               endIndent: MediaQuery.of(context).size.width * 0.08,
               indent: MediaQuery.of(context).size.width * 0.08,
               thickness: 2,
-              color: AppColors.secondary,
               height: 10,
             ),
             itemCount: hadithData.length,

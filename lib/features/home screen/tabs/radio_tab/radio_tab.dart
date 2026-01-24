@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:islamy/core/helper/app_images.dart';
+import 'package:islamy/core/theme/my_theme.dart';
+import 'package:islamy/features/home%20screen/manger/my_provider.dart';
+import 'package:provider/provider.dart';
 
 class RadioTab extends StatelessWidget {
   static const String routeName = 'radio tab';
@@ -7,6 +10,7 @@ class RadioTab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    var provider = Provider.of<MyProvider>(context);
     return Container(
       padding: EdgeInsets.symmetric(vertical: 100),
       color: Colors.transparent,
@@ -30,9 +34,13 @@ class RadioTab extends StatelessWidget {
           SizedBox(
             height: MediaQuery.of(context).size.height * .05,
             width: MediaQuery.of(context).size.width * .5,
-            child: Image.asset(AppImages.icRadioPlaylist, fit: BoxFit.fill),
+            child: provider.currentTheme == MyTheme().lightTheme
+                ? Image.asset(AppImages.icRadioPlaylist, fit: BoxFit.fill)
+                : Image.asset(
+                    AppImages.icRadioPlaylistDarkTh,
+                    fit: BoxFit.fill,
+                  ),
           ),
-          // Expanded(child: SizedBox()),
         ],
       ),
     );

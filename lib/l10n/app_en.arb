@@ -7,6 +7,11 @@
 "hadiths": "Hadiths",
 "settings": "Settings",
  "language": "Language",
-   "logout": "Logout",
-    "tasbeeh": "Tasbeeh"
+ "tasbeeh": "Tasbeeh",
+"arabic": "Arabic",
+"english": "English",
+"mode": "Mode",
+"lightMode": "Light Mode",
+"darkMode": "Dark Mode",
+"back": "Back "
 }

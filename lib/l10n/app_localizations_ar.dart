@@ -30,8 +30,23 @@ class AppLocalizationsAr extends AppLocalizations {
   String get language => 'اللغة';
 
   @override
-  String get logout => 'تسجيل الخروج';
+  String get tasbeeh => 'تسبيح';
 
   @override
-  String get tasbeeh => 'تسبيح';
+  String get arabic => 'العربية';
+
+  @override
+  String get english => 'الانجليزية';
+
+  @override
+  String get mode => 'النمط';
+
+  @override
+  String get lightMode => 'Light Mode';
+
+  @override
+  String get darkMode => 'Dark Mode';
+
+  @override
+  String get back => 'الى الخلف';
 }
